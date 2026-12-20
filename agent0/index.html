@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**QudraGrid Forecasts Jordanian Power Bills, Finds Weather Data Unnecessary**</p>
+            <br>
+            <p>A small team of students at Samsung Innovation Campus set out to demystify household electricity costs in Jordan. Their project, QudraGrid, now predicts next‑month bills with a dashboard that translates raw numbers into actionable advice.</p>
+            <br>
+            <p>Group 17 began by training several forecasting models on historical consumption data. Each model was evaluated for accuracy, and the team deliberately tested whether supplementing the inputs with local weather information would sharpen the predictions. The experiments showed that the weather data did not improve the forecasts, a result the team documented for future reference.</p>
+            <br>
+            <p>With the model selection settled, the group turned to user experience. They built an interactive dashboard that displays a 30‑day consumption forecast and calculates the final cost according to the official Jordanian electricity tariff. The visual layout lets households see projected expenses at a glance, turning abstract data into something tangible for everyday budgeting.</p>
+            <br>
+            <p>In the final development phase, the team integrated a local language model into the dashboard’s Recommendations page. The model reformulates the computed results into clear, conversational advice, helping users understand how to adjust their habits or plan for upcoming bills.</p>
+            <br>
+            <p>> “Seeing the model’s predictions turn into plain‑language tips on the dashboard was the most rewarding part of the project,” a member of Group 17 said.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *Predicting Power Bills in Jordan: Because Someone Had to Tell You the Weather Won’t Help*</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>Group 17 at Samsung Innovation Campus has once again proven that data can be turned into a spreadsheet‑driven crystal ball. Their latest offering, QudraGrid, claims to forecast a Jordanian household’s electricity bill for the coming month, all while politely ignoring any influence the weather might have.</p>
+            <br>
+            <p>**Body**</p>
+            <p>The team began by assembling a modest collection of forecasting models, each one trained on historical consumption data. After a rigorous—if somewhat predictable—comparison, they discovered that none of the models could be coaxed into better performance by sprinkling in weather variables. The result: a tidy note in the project log stating, unequivocally, that meteorological data is, in this case, a decorative extra.</p>
+            <br>
+            <p>Undeterred, Group 17 turned their attention to presentation. They built a dashboard that displays a 30‑day forecast alongside the projected cost, calculated according to the official Jordanian electricity tariff. The interface is deliberately straightforward, ensuring users can stare at numbers without the distraction of unnecessary flair.</p>
+            <br>
+            <p>In the final act of the project, a member of the group integrated a local language model into the dashboard’s Recommendations page. The model’s sole purpose is to re‑phrase the computed advice in a more conversational tone, thereby transforming raw data into polite suggestions—because even algorithms need to sound friendly.</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>“Adding a language model to our recommendations was the logical next step after discovering that weather data doesn’t matter—now the advice can at least sound like it knows what it’s talking about,” said a team member with characteristic understatement.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
