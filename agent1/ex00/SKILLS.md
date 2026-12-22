@@ -62,8 +62,8 @@ The output when there is a system prompt is strict and does not change it's form
 ---
 
 ## Chosen Approach
- 
-Without a system prompt (Test A), the same request produced three different structures in three runs: a paragraph with a question list, a summary with strengths and a recommendation, and a labeled-fields layout, each with a different length. With the system prompt (Test B), all three outputs were short plain-text paragraphs of two sentences, with no headings, bullets, or opinions. The system prompt turns the format into a fixed rule instead of a choice the AI makes each time, which is what makes it possible to process many profiles and still get the same structure for every candidate
+With systm prompt.
+Because wthout a system prompt (Test A), the same request produced three different structures in three runs: a paragraph with a question list, a summary with strengths and a recommendation, and a labeled-fields layout, each with a different length. With the system prompt (Test B), all three outputs were short plain-text paragraphs of two sentences, with no headings, bullets, or opinions. The system prompt turns the format into a fixed rule instead of a choice the AI makes each time, which is what makes it possible to process many profiles and still get the same structure for every candidate
 
 
 ## Format Tests
