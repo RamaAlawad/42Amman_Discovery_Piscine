@@ -62,36 +62,94 @@ If this is for a résumé or LinkedIn, I can rewrite it in first person or tailo
 Alice Martin is a marketer with five years of experience and skills in SEO, copywriting and project management. She can help content get found through search, write copy that speaks to its audience and keep marketing projects organized from planning to delivery.
 -----------------------------
 Alice Martin brings five years of marketing experience, with strengths in SEO, copywriting and project management. She is equipped to plan marketing work, write the content for it and help that content rank in search.
-
+## Ex 02
 ## Format Tests
 <!--
     Fill this in after Exercise 01.
     Document the 3 format experiments.
 -->
+ 
+## Format Tests
+ 
+Profile used for all 3 tests:
+ 
+```
+Name: Sophie Bernard
+Experience: 3 years as customer support manager
+Skills: conflict resolution, CRM tools, English (fluent)
+Education: Bachelor in Business Administration
+```
+ 
+### Format A — Labeled fields
+ 
+**System prompt:**
+ 
+```
+You are an HR recruiter. Always respond using these exact fields:
+PROFILE: [one sentence]
+STRENGTHS: [one sentence]
+WATCH OUT: [one gap or missing information]
+Never add anything outside these three fields.
+```
+ 
+**Result:**
+ 
+```
+PROFILE: Sophie Bernard is a customer support manager with 3 years of experience and a Bachelor in Business Administration.
+STRENGTHS: She combines conflict resolution skills with CRM tool experience and fluent English, which suits client-facing support roles.
+WATCH OUT: The profile does not mention team size, performance metrics, or which CRM tools she has used.
+```
+ 
+**Screenshot:** ![Format A result](PATH_TO_IMAGE_A)
+ 
+---
+ 
+### Format B — Bullet list
+ 
+**System prompt:**
+ 
+```
+You are an HR recruiter. Always respond with a bullet list only.
+No introduction, no conclusion.
+Each bullet is one sentence maximum.
+```
+ 
+**Result:**
+ 
+```
+- Sophie Bernard has 3 years of experience as a customer support manager.
+- She holds a Bachelor in Business Administration.
+- Her skills include conflict resolution, CRM tools, and fluent English.
+- Her background fits customer-facing support and team coordination roles.
+- The profile gives no details on team size or measurable results.
+```
+ 
+**Screenshot:** ![Format B result](PATH_TO_IMAGE_B)
+ 
+---
+ 
+### Format C — One-line verdict
+ 
+**System prompt:**
+ 
+```
+You are an HR recruiter. Respond with exactly one sentence.
+Start with SHORTLIST or PASS followed by a colon and your reason.
+```
+ 
+**Result:**
+ 
+```
+SHORTLIST: Sophie brings 3 years of customer support management, conflict resolution and CRM skills, and fluent English, which fits a support-oriented role.
+```
+ 
 
-**Format A — Labeled fields:**
-System prompt used:
-(paste here)
-
-Result:
-(paste here)
-
-**Format B — Bullet list:**
-System prompt used:
-(paste here)
-
-Result:
-(paste here)
-
-**Format C — One-line verdict:**
-System prompt used:
-(paste here)
-
-Result:
-(paste here)
-
-**My recommendation to the hiring committee:**
-(2 sentences on which format you would choose and why)
+ 
+---
+ 
+### Recommendation
+ 
+I recommend Format A (labeled fields), because its field names are fixed and predictable, so an ATS can extract each part programmatically. Format B has no stable structure to parse, and Format C compresses everything into one sentence, which loses the separate strengths and gaps that the committee needs.
 
 ---
 
