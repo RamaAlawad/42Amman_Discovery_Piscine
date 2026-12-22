@@ -66,42 +66,6 @@ The output when there is a system prompt is strict and does not change it's form
 Without a system prompt (Test A), the same request produced three different structures in three runs: a paragraph with a question list, a summary with strengths and a recommendation, and a labeled-fields layout, each with a different length. With the system prompt (Test B), all three outputs were short plain-text paragraphs of two sentences, with no headings, bullets, or opinions. The system prompt turns the format into a fixed rule instead of a choice the AI makes each time, which is what makes it possible to process many profiles and still get the same structure for every candidate
 
 
-## Format Tests
-<!--
-    Fill this in after Exercise 01.
-    Document the 3 format experiments.
--->
-
-**Format A — Labeled fields:**
-System prompt used:
-You are an HR recruiter. Always respond using these exact fields:
-PROFILE: [one sentence]
-STRENGTHS: [one sentence]
-WATCH OUT: [one gap or missing information]
-Never add anything outside these three fiel
-
-Result:
-![the output cv](images\لقطة شاشة 2026-12-21 235753.png)
-
-**Format B — Bullet list:**
-System prompt used:
-You are an HR recruiter. Always respond with a bullet list only.
-No introduction, no conclusion.
-Each bullet is one sentence maximum.
-
-
-Result:
-(paste here)
-
-**Format C — One-line verdict:**
-System prompt used:
-You are an HR recruiter. Respond with exactly one sentence.
-Start with SHORTLIST or PASS followed by a colon and your reason.
-
-
-Result:
-(paste here)
-
 **My recommendation to the hiring committee:**
 (2 sentences on which format you would choose and why)
 
