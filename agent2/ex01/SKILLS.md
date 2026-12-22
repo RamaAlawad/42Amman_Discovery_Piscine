@@ -15,11 +15,13 @@
     The 3 test results go in README.md — not here.
 -->
 
+## Persona Combination
+
 **What worked, what conflicted, how Test C compares (3 sentences):**
-Test C successfully combined the HR recruiter's three-sentence plain-text format with a little of the journalist's direct, human voice. The main conflict was between the HR limit on length and extra commentary and the journalist's human-story style, which usually needs more room. Test C was much closer to A in length and structure, while B's longer sectioned posting gave more context and encouragement to applicants.
+Test C successfully combined the three HR fields with the journalist's direct, human voice. The conflict was that three one-sentence fields left no room for a title or application steps, and WATCH OUT became an internal note about a missing salary that applicants should not see. Test C is more engaging than Test A and more structured than Test B, but it gives less detail than B about the daily work and how to apply.
 
 **Which instruction the AI prioritized in Test C (1 sentence):**
-The AI seemed to prioritize the HR recruiter's instruction, because Test C stayed within three plain-text sentences with no greeting or opinion.
+The AI prioritized the HR structure, using the journalist style only inside the three fields.
 
 
 ---
