@@ -57,7 +57,6 @@ Skills: SEO, copywriting, project management.
 Write a summary.
 
 **Result:**
-
 Alice Martin is a marketing professional with five years of experience and core skills in SEO, copywriting and project management. She combines search know-how with clear writing to create content, and brings the organizational skills to manage marketing projects.
 If this is for a résumé or LinkedIn, I can rewrite it in first person or tailor it to a specific role.
 -------------------------
