@@ -1,5 +1,5 @@
 ## System Prompt Observations
-
+### EX 00
 ### Test A: everything in one message
 **Message sent:**
 You are an HR recruiter. Summarize this candidate:
@@ -62,7 +62,7 @@ If this is for a résumé or LinkedIn, I can rewrite it in first person or tailo
 Alice Martin is a marketer with five years of experience and skills in SEO, copywriting and project management. She can help content get found through search, write copy that speaks to its audience and keep marketing projects organized from planning to delivery.
 -----------------------------
 Alice Martin brings five years of marketing experience, with strengths in SEO, copywriting and project management. She is equipped to plan marketing work, write the content for it and help that content rank in search.
-## Ex 02
+## Ex 01
 ## Format Tests
 <!--
     Fill this in after Exercise 01.
@@ -152,6 +152,8 @@ SHORTLIST: Sophie brings 3 years of customer support management, conflict resolu
 I recommend Format A (labeled fields), because its field names are fixed and predictable, so an ATS can extract each part programmatically. Format B has no stable structure to parse, and Format C compresses everything into one sentence, which loses the separate strengths and gaps that the committee needs.
 
 ---
+### EX 02
+
 ### EX 03
 
 ## USER_PROMPT_TEMPLATE
