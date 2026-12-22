@@ -31,8 +31,22 @@ Send your CV to **[email]** by **[date]**, with a link to something you've built
 ----------------
 
 ### Test C — Both combined result:
+
  **PROFILE:** We're looking for a Junior Web Developer to join our four-person Product team full-time, with remote work possible, to help build and improve web pages people actually use.
 
 **STRENGTHS:** You know HTML, CSS and basic JavaScript, and if you've also tried React or Figma, that's a welcome bonus rather than a requirement.
+
+---------------------------------------------------------------------------------------------
+### EX 01
+**Step one -Create the conflict :**
+You are writing a job posting.
+1. The entire posting must be a maximum of 5 lines, short and scannable. It must include the position, team, contract and all requirements.
+2. Start with a compelling opening sentence that makes the reader want to apply. Be engaging and vivid, not corporate, and show what a day in this role feels like.
+Your morning starts with a customer who's stuck, and by afternoon they're telling you what they want to do next, because you made it click.
+**Result:**
+🚀 Customer Success Manager: turn questions into solutions and first-time buyers into long-term fans.
+🤝 Team: join our 8-person Sales and Support team.
+📍 Contract: full-time, on-site.
+✅ Required: communication skills, CRM experience and fluent English. Sound like you? Apply now!
 
 **WATCH OUT:** The salary range is missing, so add it before publishing so applicants can decide honestly whether to apply.
