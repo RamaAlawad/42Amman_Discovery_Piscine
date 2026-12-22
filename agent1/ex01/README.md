@@ -100,7 +100,7 @@ STRENGTHS: She combines conflict resolution skills with CRM tool experience and 
 WATCH OUT: The profile does not mention team size, performance metrics, or which CRM tools she has used.
 ```
  
-**Screenshot:** ![Format A result](PATH_TO_IMAGE_A)
+**Screenshot:** ![Format A result](agent1\images\لقطة شاشة 2026-12-21 235753.png)
  
 ---
  
@@ -124,7 +124,7 @@ Each bullet is one sentence maximum.
 - The profile gives no details on team size or measurable results.
 ```
  
-**Screenshot:** ![Format B result](PATH_TO_IMAGE_B)
+**Screenshot:** ![Format B result](agent1\images\لقطة شاشة 2026-12-22 000054.png)
  
 ---
  
