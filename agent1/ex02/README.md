@@ -153,9 +153,7 @@ I recommend Format A (labeled fields), because its field names are fixed and pre
 
 ---
 ### EX 02
-
-### EX 03
-
 ## USER_PROMPT_TEMPLATE
 
 In article.py, USER_PROMPT was a fixed text written for one single article, while USER_PROMPT_TEMPLATE contains the {candidate_profile} placeholder that the script replaces automatically with each candidate's profile before the request is sent. This matters because the same template and the same system prompt can be reused for every candidate, so the structure stays identical and no one has to rewrite the prompt by hand for each profile.
+### EX 03
