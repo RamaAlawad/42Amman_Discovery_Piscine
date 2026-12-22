@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Postings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">Communications</p>
+            <h1 class="publication-name">We're Hiring</h1>
+            <p class="publication-tagline">Come build something worth building.</p>
+        </div>
+    </header>
+
+    <!-- ============================================================
+         Reference file only — do not copy this into your submission.
+         posting.py generates a fresh index.html in your working folder
+         each time it runs. You do not need to create or copy this file.
+    ============================================================ -->
+    <main class="container">
+        <div class="postings-list">
+            <!-- JOB_POSTINGS -->
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 2x0 &mdash; Two Minds, One Voice &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const list = document.querySelector(".postings-list");
+        if (list && list.children.length === 0) {
+            list.innerHTML = '<p class="empty-state">Run posting.py to see job postings here.</p>';
+        }
+    </script>
+
+</body>
+</html>
