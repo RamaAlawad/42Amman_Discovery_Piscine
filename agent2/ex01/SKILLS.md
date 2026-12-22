@@ -26,17 +26,14 @@ The AI prioritized the HR structure, using the journalist style only inside the 
 
 ---
 
+
 ## Instruction Hierarchy
-<!--
-    Fill this in after Exercise 01.
-    The prompts and results go in README.md — not here.
--->
 
 **What changed and why hierarchy matters (2 sentences):**
-(your answer)
+The first version met both rules but used long, crowded lines and added details that were not in the brief, while the second had a 13-word opening followed by short, clear fields with no invented information. Making the hierarchy explicit matters because it tells the AI what to sacrifice when the rules pull against each other, instead of letting it guess.
 
 **Which instruction takes priority in a job posting, and why (1 sentence):**
-(your answer)
+Structure and accuracy should generally take priority over style, because candidates and ATS systems need to find correct information quickly.
 
 ---
 
