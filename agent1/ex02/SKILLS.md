@@ -86,19 +86,12 @@ Without it, the AI would decide the structure by itself, so the output could be 
     Document what you learned from processing all 3 candidates.
 -->
 
-**Which candidate broke my format:**
-(describe what happened)
-
-**How I handled the incomplete profile:**
-(describe your fix)
-
-**How I adapted for the prose version (plot twist):**
-(describe the change in your system prompt)
-
 **3 rules for writing a robust system prompt:**
-1. (rule one)
-2. (rule two)
-3. (rule three)
+---
 
-2. (rule two)
-3. (rule three)
+## Robustness Rules
+
+1. Always tell the AI what to do when information is missing. If you don't, it will fill the gap by inventing details, and one made-up skill in an HR file is a real problem.
+2. Test your prompt on the worst input, not the best one. A prompt that works on a complete profile can still break on an empty one, so run it on the strangest case before trusting it.
+3. Fix the prompt, never the output. If one card comes out wrong, change the rule that allowed it, because editing the result by hand will not help the next 46 candidates.
+
