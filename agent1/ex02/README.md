@@ -11,7 +11,7 @@ Skills: SEO, copywriting, project management..
 
 Alice Martin is a marketing professional with 5 years of experience and skills in SEO, copywriting and project management. This mix suggests she could both create search-friendly content and coordinate the work needed to deliver it. She may be a good fit for roles such as Content Marketing Manager, SEO Specialist or Marketing Project Manager.
 
-**To explore at screening**
+To explore at screening
 - Which results can she show, such as organic traffic growth, rankings or conversions?
 - What was the size and scope of the projects she led, and did she manage people or budgets?
 - Which industries, channels and tools has she worked with?
@@ -21,28 +21,28 @@ Alice Martin is a marketing professional with 5 years of experience and skills i
 
 Alice brings 5 years of marketing experience, with skills in SEO, copywriting and project management. She appears able to both produce search-optimized content and manage its delivery, which could suit a Content Marketing Manager, SEO Specialist or Marketing Project Manager role.
 
-**Strengths**
+Strengths
 - Her SEO and copywriting skills complement each other well for organic growth and content work.
 - Project management suggests she can coordinate timelines and stakeholders.
 
-**To verify at screening**
+To verify at screening
 - What measurable results has she achieved, such as traffic, rankings or conversions?
 - What size of projects, budgets or teams has she managed?
 - Which industries and tools does she know?
 - What are her target role, salary expectations and availability?
 
-**Recommendation:** Invite her to an initial screening call if the open role centres on content or organic marketing. The information provided is too limited to assess seniority or overall fit.
+Recommendation: Invite her to an initial screening call if the open role centres on content or organic marketing. The information provided is too limited to assess seniority or overall fit.
 ---------------------------------
 **Candidate Summary: Alice Martin**
 
-**Profile:** Marketing professional with 5 years of experience.
+Profile: Marketing professional with 5 years of experience.
 
-**Key skills:** SEO, copywriting and project management.
+Key skills: SEO, copywriting and project management.
 
-**Assessment:** Alice combines content creation and search optimisation with the ability to organise delivery. She is a potential fit for content marketing, SEO or marketing project roles. Her achievements, industry background, tools and leadership experience aren't stated, so these should be checked before judging her level or fit.
+Assessment: Alice combines content creation and search optimisation with the ability to organise delivery. She is a potential fit for content marketing, SEO or marketing project roles. Her achievements, industry background, tools and leadership experience aren't stated, so these should be checked before judging her level or fit.
 
-**Next step:** Hold a short screening call and ask for two or three examples of campaigns she led, with measurable results.
-
+Next step: Hold a short screening call and ask for two or three examples of campaigns she led, with measurable results.
+*****************************************************************
 ### Test B: system prompt + user message
 **System prompt:**
 You are an HR recruiter at a tech company that uses ATS software.
@@ -62,68 +62,97 @@ If this is for a résumé or LinkedIn, I can rewrite it in first person or tailo
 Alice Martin is a marketer with five years of experience and skills in SEO, copywriting and project management. She can help content get found through search, write copy that speaks to its audience and keep marketing projects organized from planning to delivery.
 -----------------------------
 Alice Martin brings five years of marketing experience, with strengths in SEO, copywriting and project management. She is equipped to plan marketing work, write the content for it and help that content rank in search.
-
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+## Ex 02
 ## Format Tests
 <!--
     Fill this in after Exercise 01.
     Document the 3 format experiments.
 -->
-
-**Format A — Labeled fields:**
-System prompt used:
+ 
+## Format Tests
+ 
+Profile used for all 3 tests:
+ 
+```
+Name: Sophie Bernard
+Experience: 3 years as customer support manager
+Skills: conflict resolution, CRM tools, English (fluent)
+Education: Bachelor in Business Administration
+```
+ 
+### Format A — Labeled fields
+ 
+**System prompt:**
+ 
+```
 You are an HR recruiter. Always respond using these exact fields:
 PROFILE: [one sentence]
 STRENGTHS: [one sentence]
 WATCH OUT: [one gap or missing information]
-Never add anything outside these three fiel
-
-Result:
-![the output cv](images\لقطة شاشة 2026-12-21 235753.png)
-
-**Format B — Bullet list:**
-System prompt used:
+Never add anything outside these three fields.
+```
+ 
+**Result:**
+ 
+```
+PROFILE: Sophie Bernard is a customer support manager with 3 years of experience and a Bachelor in Business Administration.
+STRENGTHS: She combines conflict resolution skills with CRM tool experience and fluent English, which suits client-facing support roles.
+WATCH OUT: The profile does not mention team size, performance metrics, or which CRM tools she has used.
+```
+ 
+**Screenshot:** ![Format A result](agent1\images\لقطة شاشة 2026-12-21 235753.png)
+ 
+---
+ 
+### Format B — Bullet list
+ 
+**System prompt:**
+ 
+```
 You are an HR recruiter. Always respond with a bullet list only.
 No introduction, no conclusion.
 Each bullet is one sentence maximum.
-
-
-Result:
-![The output cv](images\لقطة شاشة 2026-12-22 000054.png)
-
-**Format C — One-line verdict:**
-System prompt used:
+```
+ 
+**Result:**
+ 
+```
+- Sophie Bernard has 3 years of experience as a customer support manager.
+- She holds a Bachelor in Business Administration.
+- Her skills include conflict resolution, CRM tools, and fluent English.
+- Her background fits customer-facing support and team coordination roles.
+- The profile gives no details on team size or measurable results.
+```
+ 
+**Screenshot:** ![Format B result](agent1\images\لقطة شاشة 2026-12-22 000054.png)
+ 
+---
+ 
+### Format C — One-line verdict
+ 
+**System prompt:**
+ 
+```
 You are an HR recruiter. Respond with exactly one sentence.
 Start with SHORTLIST or PASS followed by a colon and your reason.
+```
+ 
+**Result:**
+ 
+```
+SHORTLIST: Sophie brings 3 years of customer support management, conflict resolution and CRM skills, and fluent English, which fits a support-oriented role.
+```
+ 
 
+ 
+---
+ 
+### Recommendation
+ 
+I recommend Format A (labeled fields), because its field names are fixed and predictable, so an ATS can extract each part programmatically. Format B has no stable structure to parse, and Format C compresses everything into one sentence, which loses the separate strengths and gaps that the committee needs.
 
-Result:
-
-Here's a CV draft using only the details you gave:
-
-**Sophie Bernard**
-Customer Support Manager
-
-**Summary**
-Customer support manager with 3 years of experience, skilled in conflict resolution and CRM tools. Fluent in English, with a Bachelor's degree in Business Administration.
-
-**Experience**
-Customer Support Manager (3 years)
-
-**Education**
-Bachelor in Business Administration
-
-**Skills**
-Conflict resolution · CRM tools
-
-**Languages**
-English (fluent)
-
-To finish it, send me her contact details, employer name and dates, university and graduation year, the CRM tools she's used, and two or three real things she did or achieved in the role. Is this for a particular job? If so, paste the posting and I'll tailor the CV to it.
-
-**My recommendation to the hiring committee:**
-I recommend Format A (labeled fields). Its field names are fixed and predictable, so an ATS can extract each part programmatically, while a bullet list or a single sentence has no stable structure to parse.
-
+---
+### EX 03
 
 ## USER_PROMPT_TEMPLATE
 
