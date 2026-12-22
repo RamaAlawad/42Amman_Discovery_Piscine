@@ -37,6 +37,7 @@ Send your CV to **[email]** by **[date]**, with a link to something you've built
 **STRENGTHS:** You know HTML, CSS and basic JavaScript, and if you've also tried React or Figma, that's a welcome bonus rather than a requirement.
 
 ---------------------------------------------------------------------------------------------
+## Instruction Hierarchy 
 ### EX 01
 **Step one -Create the conflict :**
 You are writing a job posting.
