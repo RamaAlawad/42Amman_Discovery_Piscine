@@ -124,7 +124,19 @@ To finish it, send me her contact details, employer name and dates, university a
 **My recommendation to the hiring committee:**
 I recommend Format A (labeled fields). Its field names are fixed and predictable, so an ATS can extract each part programmatically, while a bullet list or a single sentence has no stable structure to parse.
 
-
+### EX 02
 ## USER_PROMPT_TEMPLATE
 
 In article.py, USER_PROMPT was a fixed text written for one single article, while USER_PROMPT_TEMPLATE contains the {candidate_profile} placeholder that the script replaces automatically with each candidate's profile before the request is sent. This matters because the same template and the same system prompt can be reused for every candidate, so the structure stays identical and no one has to rewrite the prompt by hand for each profile.
+
+### EX 03
+## Format Robustness
+
+**Which candidate broke my format:**
+Candidate 3 (the "unknown" profile) was the one that tested my format. My ex02 prompt only said to write "Not provided" for a missing field, so with a profile that had no information at all, the card could fill every field with "Not provided", repeat it for each skill, or even invent details to complete the three skill lines.
+
+**How I handled the incomplete profile:**
+I added an explicit rule to the system prompt: if the profile contains almost no usable information, keep the same structure, write "Not provided" for the name and role, use a single "• Not provided" line for skills, and set the verdict to "Insufficient information to evaluate this candidate." This way the card keeps the same shape as the others and the AI has no reason to invent anything.
+
+**How I adapted for the prose version (plot twist):**
+When Legal banned field names, I could not simply delete the labels, because the whole prompt was built around them. I rewrote the format instructions as three plain sentences (name and role, up to three skills, one verdict), banned labels, bullets, lists and markdown, and rewrote the missing-data rule so that an empty profile produces one plain sentence saying no evaluation is possible.
